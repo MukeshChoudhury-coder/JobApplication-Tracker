@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Job Application Tracker"</title>
+	<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!--Search nave-->
+    <nav class="search-sort-container">
+  <form class="searchForm">
+    <input type="text" placeholder="Search by Company,Status,Role...." class="searchInpt">
+    <button>Search</button>
+  </form>
+    </nav>
+
+    <!-- status counts and buttons-->
+     <div class="buttons-container">
+  <button class="alls">All <small class="all-count">0</small></button>
+    <button class="offers">Offer <small class="offer-count">0</small></button>
+        <button class="rejects">Reject<small class="reject-count">0</small></button>
+        <button class="pendings">Pending<small class="pending-count">0</small></button>
+   <button class="interviews">Interview <small class="interview-count">0</small></button>
+                
+  </div>
+<!-- Change Application Input-->
+
+<div class="change-application-sec">
+  <p>Change Application</p>
+  
+  <form class="userInpts">
+    <div class="company-input">
+      <label>COMPANY</label>
+      <input type="text" id="company" required >
+    </div>
+    
+    <div class="job-role">
+      <label>JOB ROLE</label>
+      <input type="text" id="joberole">
+    </div>
+    
+        <div class="append-date">
+          <label>APPLIED DATE</label>
+         <input type="date" id="appenddate">
+          </div>
+    
+              <label>Status</label>
+           <select id="status" required>
+          <option value="Pending">Pending</option>
+          <option value="Interview">Interview</option>
+          <option value="Rejected">Rejected</option>
+          <option value="Offer">Offer</option>
+           </select>
+            <button class="save-change">Done</button>
+ 
+         </div>
+  </form>
+</div>
+
+
+ <div class="undoBtn">
+	    <p class="undo-para"></p>
+	   <div>
+       <button class="btn-undo">Undo</button>
+       <button class="btn-redo">Redo</button>
+     </div>
+	 </div>
+<!-- user application-->
+	<div class="user-application-div">
+	  <div class="user-application-container"></div>
+	</div>
+	
+
+	<script src="script.js"></script>
+</body>
+</html>
